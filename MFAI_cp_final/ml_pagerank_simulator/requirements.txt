@@ -1,0 +1,8 @@
+streamlit
+networkx
+scipy
+numpy
+pandas
+scikit-learn
+matplotlib
+google-generativeai
